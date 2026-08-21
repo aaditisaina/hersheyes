@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choco Bliss</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fff8f0;
+      color: #3b1f16;
+    }
+
+    header {
+      background: #4b2118;
+      color: white;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 28px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: bold;
+    }
+
+    .hero {
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 8%;
+      background: linear-gradient(135deg, #fff1df, #f3d0ad);
+    }
+
+    .hero-text {
+      max-width: 550px;
+    }
+
+    .hero h2 {
+      font-size: 60px;
+      color: #4b2118;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #7b351f;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .chocolate {
+      font-size: 180px;
+      filter: drop-shadow(10px 15px 10px #9c765f);
+    }
+
+    .products {
+      padding: 70px 8%;
+      text-align: center;
+    }
+
+    .products h2 {
+      font-size: 38px;
+      margin-bottom: 40px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 5px 20px rgba(75, 33, 24, 0.12);
+    }
+
+    .card .emoji {
+      font-size: 70px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 23px;
+    }
+
+    .card p {
+      color: #6d5046;
+      margin-bottom: 15px;
+    }
+
+    .price {
+      color: #7b351f;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #4b2118;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+      }
+
+      .hero h2 {
+        font-size: 42px;
+      }
+
+      .chocolate {
+        font-size: 120px;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      nav a {
+        margin-left: 10px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🍫 Choco Bliss</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Chocolates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h2>Happiness Wrapped in Chocolate</h2>
+      <p>
+        Discover delicious, handcrafted chocolates made with premium
+        ingredients and a whole lot of love.
+      </p>
+      <a href="#products" class="btn">Explore Chocolates</a>
+    </div>
+
+    <div class="chocolate">🍫</div>
+  </section>
+
+  <section class="products" id="products">
+    <h2>Our Favorites</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <div class="emoji">🍫</div>
+        <h3>Classic Dark Chocolate</h3>
+        <p>Rich, smooth and perfectly bittersweet.</p>
+        <div class="price">₹199</div>
+      </div>
+
+      <div class="card">
+        <div class="emoji">🍬</div>
+        <h3>Caramel Crunch</h3>
+        <p>Creamy caramel combined with crunchy chocolate.</p>
+        <div class="price">₹249</div>
+      </div>
+
+      <div class="card">
+        <div class="emoji">🍓</div>
+        <h3>Strawberry Delight</h3>
+        <p>Sweet strawberry flavor wrapped in creamy chocolate.</p>
+        <div class="price">₹229</div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>© 2026 Choco Bliss · Made with ❤️ and 🍫</p>
+  </footer>
+
+</body>
+</html>
